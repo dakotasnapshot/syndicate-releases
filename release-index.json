@@ -469,6 +469,20 @@
       "sha256": "b59162c771f374954d0a77660bb901c90388360a27428eac64d7e51afd8e4240",
       "tag": "desktop-v0.1.14",
       "url": "https://github.com/dakotasnapshot/syndicate-releases/releases/download/desktop-v0.1.14/Syndicate-0.1.14-macOS-universal.zip"
+    },
+    {
+      "name": "Syndicate-0.1.15-macOS-universal.dmg",
+      "size": 271353978,
+      "sha256": "471f3c21f85e45f6325c89e14fbd0b339ac87b95f482b4e2abed9491294ca463",
+      "tag": "desktop-v0.1.15",
+      "url": "https://github.com/dakotasnapshot/syndicate-releases/releases/download/desktop-v0.1.15/Syndicate-0.1.15-macOS-universal.dmg"
+    },
+    {
+      "name": "Syndicate-0.1.15-macOS-universal.zip",
+      "size": 269152634,
+      "sha256": "f7baf1bba9d115f8be3d077748089946093a02a12fc33c6fcac98e934f7d3ab5",
+      "tag": "desktop-v0.1.15",
+      "url": "https://github.com/dakotasnapshot/syndicate-releases/releases/download/desktop-v0.1.15/Syndicate-0.1.15-macOS-universal.zip"
     }
   ]
 }
